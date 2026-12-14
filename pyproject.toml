@@ -11,7 +11,7 @@ license = { text = "ISC" }
 dependencies = [
     "Django (>=5.2)",
     "django-oscar (>=4.2.1,<4.3)",
-    "zeep (>=4.3.3,<5)",
+    "zeep (>=5.0.0,<6)",
     "django-stubs-ext (>=5.2.9)",
     "pybreaker (>=1.4.1,<2)",
     "requests (>=2.34.2,<3)",
