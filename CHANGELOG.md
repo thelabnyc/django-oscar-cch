@@ -1,5 +1,11 @@
 # Changes
 
+## v7.11.1 (2026-12-14)
+
+### Fix
+
+- **deps**: update dependency zeep to v5
+
 ## v7.11.0 (2026-10-30)
 
 ### Feat
