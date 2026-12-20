@@ -34,7 +34,7 @@ dev = [
     "lxml (==6.2.1)",
     "psycopg2-binary (==2.9.13)",
     "sorl-thumbnail (==13.5.0)",
-    "sphinx-rtd-theme (==3.1.0)",
+    "sphinx-rtd-theme (==3.1.1)",
     "sphinx (==9.1.1) ; python_version < '3.13'",
     "sphinx (==9.2.0) ; python_version >= '3.13'",
     "tox (==4.69.1)",
